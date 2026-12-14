@@ -192,7 +192,7 @@ export default function GiftClient({ data }: Props) {
       setIsPunching(true)
       setQuizStatus('wrong')
       setQuizFeedback('')
-      setWrongModalMsg('طب مفيش عيد ميلاد ')
+      setWrongModalMsg(' طب مش هنكمل الهدية')
 
       // يفتح البوكس بعد لحظة الضربة
       setTimeout(() => {
@@ -892,7 +892,7 @@ export default function GiftClient({ data }: Props) {
             </button>
             <div className="quiz-modal-icon-bounce">🥊</div>
             <h3 className="quiz-modal-title" style={{ fontSize: '1.5rem', color: '#5c3826', margin: '0.8rem 0 1.2rem', fontWeight: 700 }}>
-              طب مفيش عيد ميلاد
+             طب مش هنكمل الهدية
             </h3>
             <button
               className="btn-primary"
